@@ -1,13 +1,9 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "changelog": [
-    "Added customizable hotkey for map toggle (configurable in settings)",
-    "Integrated FontAwesome icons throughout the UI for a better look",
-    "Added in-game notification system for better user feedback",
-    "Complete UI redesign with modern dark theme and improved styling",
-    "Enhanced settings menu with icon-labeled sections",
-    "Improved config save functionality with better error handling",
-    "Changed default map opacity from 200 to 150 for better visibility",
-    "Updated default checkpoint color for better contrast"
+    "Redesigned settings menu",
+    "Map stays hidden in the pause menu and SAMPFUNCS console",
+    "Removed unnecessary log writes",
+    "Cleaner marker text outline"
   ]
 }
